@@ -1,7 +1,7 @@
 {
   "qq_number": "2173402997",
   "group_number": "143536949",
-  "updated_at": "2026-11-27T14:28:02+00:00",
+  "updated_at": "2026-12-01T10:30:13+00:00",
   "skins": [
     {
       "name": "离线天使2",
@@ -232,6 +232,12 @@
       "thumb": "失重医疗室脆脆.bds_py_26_light_thumb.png",
       "full": "失重医疗室脆脆.bds_py_26_light_thumb.png",
       "file_id": "fa206575fb72b414c431c12a23ec4da3"
+    },
+    {
+      "name": "镜隅茶会 脆脆",
+      "file": "镜隅茶会脆脆.bdi",
+      "thumb": "镜隅茶会脆脆.bdi_py_26_light_thumb.png",
+      "full": "镜隅茶会脆脆.bdi_py_26_light_thumb.png"
     }
   ]
 }
