@@ -1,7 +1,7 @@
 {
   "qq_number": "2173402997",
   "group_number": "1080025377",
-  "updated_at": "2026-11-20T14:46:57+00:00",
+  "updated_at": "2026-12-06T11:20:19+00:00",
   "skins": [
     {
       "name": "灰键讯号1",
@@ -334,6 +334,13 @@
       "thumb": "触雾见青山闷闷.bds_py_26_light_thumb.png",
       "full": "触雾见青山闷闷.bds_py_26_light_thumb.png",
       "file_id": "36860bcf4623928bd657b27e3065c518"
+    },
+    {
+      "name": "喜欢布偶 韩文 闷闷",
+      "file": "喜欢布偶韩文闷闷.bds",
+      "thumb": "喜欢布偶韩文闷闷.bds_py_26_light_thumb.png",
+      "full": "喜欢布偶韩文闷闷.bds_py_26_light_thumb.png",
+      "file_id": "d9933b412de6aca61d512f4e4829eba8"
     }
   ]
 }
