@@ -1,7 +1,7 @@
 {
   "qq_number": "2173402997",
   "group_number": "1080025377",
-  "updated_at": "2026-12-14T13:26:52+00:00",
+  "updated_at": "2026-12-14T13:29:06+00:00",
   "skins": [
     {
       "name": "灰键讯号1",
@@ -441,6 +441,13 @@
       "thumb": "冰川纪闷闷.bdi_py_26_light_thumb.png",
       "full": "冰川纪闷闷.bdi_py_26_light_thumb.png",
       "file_id": "0a643ed93aa8c118061f7918d84618c5"
+    },
+    {
+      "name": "冰川纪 脆脆",
+      "file": "冰川纪脆脆.bds",
+      "thumb": "冰川纪脆脆.bds_py_26_light_thumb.png",
+      "full": "冰川纪脆脆.bds_py_26_light_thumb.png",
+      "file_id": "876ff9c7c27292e6663a4e09214fc3c3"
     }
   ]
 }
