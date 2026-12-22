@@ -1,7 +1,7 @@
 {
   "qq_number": "2173402997",
   "group_number": "1134982995",
-  "updated_at": "2026-12-22T13:57:53+00:00",
+  "updated_at": "2026-12-22T14:10:36+00:00",
   "skins": [
     {
       "name": "旧祠残祀 闷",
@@ -40,6 +40,13 @@
       "file": "旧祠残祀特殊音-无背景.bdi",
       "thumb": "旧祠残祀特殊音-无背景.bdi_py_26_light_thumb.png",
       "full": "旧祠残祀特殊音-无背景.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "旧祠残祀 特殊音",
+      "file": "旧祠残祀特殊音.bds",
+      "thumb": "旧祠残祀特殊音.bds_py_26_light_thumb.png",
+      "full": "旧祠残祀特殊音.bds_py_26_light_thumb.png",
+      "file_id": "b7010d8eedc50ea453ad6d8666286929"
     }
   ]
 }
